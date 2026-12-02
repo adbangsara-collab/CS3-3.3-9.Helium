@@ -1,3 +1,9 @@
-# Digital disassociation health assistant
+# CS3-3.3-9.Helium
 
-For this project, we aim to create a digital aide for those who occasionally suffers from forms of disassociation such as identity association, depersonalization, derealization, etc. For now, the features of this project will just include questions and grounding activities to help the user.
+Helpful Learning Resources:
+
+https://www.w3schools.com/python/
+
+https://www.justice.gov/epstein
+
+https://www.fda.gov/animal-veterinary/animal-health-literacy/all-about-bse-mad-cow-disease
