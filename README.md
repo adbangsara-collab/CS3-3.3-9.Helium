@@ -9,7 +9,6 @@ Sample questions and instructions to expect:
 "Name 3 things you can see"
 "Name 2 things you can smell"
 "Name 1 thing you can feel"
-Line 12
 Helpful Learning Resources:
 
 https://www.w3schools.com/python/
